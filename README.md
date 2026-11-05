@@ -31,6 +31,7 @@ Looking for engineers, scientists and economists to build with.
 | 2 | [📐 Quantitative compliance models](#2-quantitative-legal-compliance-models) | Scoring framework + paper | Data scientists, mathematicians, developers |
 | 3 | [🌱 Sustainability efficiency model](#3-sustainability-efficiency-measurement) | Revised, peer-reviewed model | Econometricians, mathematicians, economists |
 | 4 | [🧠 Neuroscience-inspired legal LLMs](#4-neuroscience-inspired-legal-llms) | Dataset + benchmark | Neuroscientists, ML engineers, lawyers |
+| 5 | [📊 AI model explorer](#5-ai-model-explorer) · 🆓 *free to use* | Open dataset of 224 AI models + interactive explorer | Feedback, developers, data analysts, AI and legal researchers |
 
 <a id="1-bridgellm"></a>
 
@@ -78,6 +79,19 @@ Comparing how LLMs and the human brain process information, to improve legal LLM
 |---|---|
 | **Output** | An annotated case-law dataset (France and common law) and a benchmark for legal LLMs |
 | **Looking for** | Neuroscientists · ML engineers · behavioural scientists · lawyers |
+
+<a id="5-ai-model-explorer"></a>
+
+#### 5. 📊 AI model explorer: compare 224 AI models, free
+
+A source-checked, dated dataset of 224 AI models from eight developers (2023 to 2026), with a free explorer in your browser: compare vendors on release dates, status, retirement, pricing and context windows, with unverified values greyed out. Check which model you build on is still supported.
+
+| | |
+|---|---|
+| **Output** | Open dataset and interactive explorer, licensed CC BY 4.0 |
+| **Looking for** | Constructive criticism, corrections and recommendations · developers · data analysts · AI and legal researchers |
+| **Try it** | 👉 [Open the explorer](https://www.kimavocat.com/ai-model-explorer/) |
+| **Repository** | [comparative-list-ai-model-releases](https://github.com/habbine/comparative-list-ai-model-releases) (fork it and run your own) |
 
 ---
 
