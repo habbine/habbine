@@ -32,6 +32,7 @@ Looking for engineers, scientists and economists to build with.
 | 3 | [🌱 Sustainability efficiency model](#3-sustainability-efficiency-measurement) | Revised, peer-reviewed model | Econometricians, mathematicians, economists |
 | 4 | [🧠 Neuroscience-inspired legal LLMs](#4-neuroscience-inspired-legal-llms) | Dataset + benchmark | Neuroscientists, ML engineers, lawyers |
 | 5 | [📊 AI model explorer](#5-ai-model-explorer) · 🆓 *free to use* | Open dataset of 224 AI models + interactive explorer | Feedback, developers, data analysts, AI and legal researchers |
+| 6 | [🚀 SYNAPSE](#6-synapse) · 🛰️ *NASA Space Apps* | Open-source health-monitoring prototype for astronauts | Space-medicine clinicians, biomedical and wearable engineers, developers |
 
 <a id="1-bridgellm"></a>
 
@@ -93,11 +94,24 @@ A source-checked, dated dataset of 224 AI models from eight developers (2023 to 
 | **Try it** | 👉 [Open the explorer](https://www.kimavocat.com/ai-model-explorer/) |
 | **Repository** | [comparative-list-ai-model-releases](https://github.com/habbine/comparative-list-ai-model-releases) (fork it and run your own) |
 
+<a id="6-synapse"></a>
+
+#### 6. 🚀 SYNAPSE: health monitoring for astronauts on long missions
+
+Built with Ishan Sinha (Team 3S) for the NASA Space Apps Challenge, Paris, 14 to 15 November 2026, on the challenge "Create Health Monitoring Software for Astronauts on Space Missions". An astronaut with no medical training sees what to do next, judged against their own baseline, their recent norm and a published standard. Where no verified limit exists, it shows the trend and says so. It runs offline as one file, with synthetic crew data, and every number links to a source. It is a prototype, not a medical device.
+
+| | |
+|---|---|
+| **Output** | Open-source prototype (Apache-2.0) and a reference model for integrating specialist health modules |
+| **Looking for** | Space-medicine clinicians and flight surgeons (to review the limits) · biomedical and wearable engineers · developers |
+| **Try it** | 👉 [Open the live prototype](https://synapsetechnologies.us/) |
+| **Repository** | [synapse](https://github.com/habbine/synapse) |
+
 ---
 
 ### 👥 Who I'd love to hear from
 
-`Engineers & developers` `Data scientists` `Applied mathematicians & physicists` `Economists & econometricians` `Behavioural & neuroscientists` `Lawyers & legal scholars`
+`Engineers & developers` `Space-medicine clinicians` `Data scientists` `Applied mathematicians & physicists` `Economists & econometricians` `Behavioural & neuroscientists` `Lawyers & legal scholars`
 
 ### 🧩 What I bring
 
